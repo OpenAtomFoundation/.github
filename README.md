@@ -77,6 +77,9 @@ The Foundation continues to build a development system for open source projects,
 | 54 | Anolis OS | Operating System | [Gitee](https://gitee.com/openanolis) / [GitHub](https://github.com/orgs/openanolis) |
 | 55 | AISHPerf AI Software & Hardware Testing Benchmark | Software & Hardware Testing | [Gitee](https://gitee.com/aishperf-caict/aishperf_openness/) |
 | 56 | ExusData | Artificial Intelligence | [AtomGit](https://ai.atomgit.com/psibot-ai/SynData) |
+| 57 | Space AICOS | Artificial Intelligence | [GitHub](https://github.com/stateioc) |
+| 58 | RoboFusion | Robotics | [GitHub](https://github.com/Tencent-Hunyuan/Hy-Embodied-RoboFusion) |
+| 59 | Kindling | Cloud Native | [GitHub](https://github.com/harmonycloud/kindling) |
 
 
 ### Pre-Incubation Projects
@@ -96,7 +99,8 @@ The Foundation continues to build a development system for open source projects,
 | 9 | EasyXMen Secure Vehicle-Control Operating System (开源小满) | Operating System | [AtomGit](https://atomgit.com/easyxmen) |
 | 10 | EasyDarwin Streaming Media Server | Software Tools | [GitHub](https://github.com/easydarwin) |
 | 11 | Infinity AI Gateway | Artificial Intelligence | [GitHub](https://github.com/yf-networks/ai-gateway) |
-| 12 | Space AICOS | Artificial Intelligence | [GitHub](https://github.com/stateioc) |
+| 12 | AGIROS (智能机器人操作系统) | Robotics | [Gitee](https://gitee.com/agiros) |
+| 13 | OPIC | Artificial Intelligence | [GitHub](https://github.com/Project-Opic) |
 
 
 ### Archived Projects
